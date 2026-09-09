@@ -1,0 +1,1 @@
+Wiki summaries are non-normative. Follow the versioned [architecture documents](https://github.com/abdullahbodur/horo-engine/blob/main/docs/architecture/README.md) and [ADRs](https://github.com/abdullahbodur/horo-engine/blob/main/docs/adr/README.md) in the main repository.
